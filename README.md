@@ -28,22 +28,22 @@
 
 📊 **this week i spent my time on:**
 <!--START_SECTION:waka-->
-**🕐 Total Coding Time**: 12 hrs 14 mins
+**🕐 Total Coding Time**: 13 hrs 38 mins
 
 **💻 Programming Languages**:
 ```text
-TypeScript      █████████░░░░░░░░░░░░░░░░ 36.47% 4 hrs 43 mins
-Markdown        █████░░░░░░░░░░░░░░░░░░░░ 20.47% 2 hrs 38 mins
-YAML            ██░░░░░░░░░░░░░░░░░░░░░░░  9.12% 1 hr 10 mins
-JavaScript      ██░░░░░░░░░░░░░░░░░░░░░░░  8.53% 1 hr 6 mins
-Bash            █░░░░░░░░░░░░░░░░░░░░░░░░  5.68% 44 mins
+TypeScript      ████████░░░░░░░░░░░░░░░░░ 31.52% 4 hrs 34 mins
+JavaScript      ██████░░░░░░░░░░░░░░░░░░░ 23.30% 3 hrs 22 mins
+Markdown        ██████░░░░░░░░░░░░░░░░░░░ 22.25% 3 hrs 13 mins
+Other           ██░░░░░░░░░░░░░░░░░░░░░░░  6.03% 52 mins
+YAML            █░░░░░░░░░░░░░░░░░░░░░░░░  5.62% 48 mins
 ```
 
 **🛠️ Editors**:
 ```text
-VS Code         ████████████████░░░░░░░░░ 65.87%
-OMP             ████████░░░░░░░░░░░░░░░░░ 31.88%
-Opencode Cli    ░░░░░░░░░░░░░░░░░░░░░░░░░  1.27%
+OMP             █████████████░░░░░░░░░░░░ 50.44%
+VS Code         ████████████░░░░░░░░░░░░░ 48.43%
+Opencode Cli    ░░░░░░░░░░░░░░░░░░░░░░░░░  1.14%
 ```
 
 **💻 Operating Systems**:
@@ -53,11 +53,11 @@ Linux           █████████████████████�
 
 **📂 Projects**:
 ```text
-dev-blog                       ████████████████░░░░░░░░░ 63.73%
-blog-backend                   █████░░░░░░░░░░░░░░░░░░░░ 20.57%
-tmp                            ██░░░░░░░░░░░░░░░░░░░░░░░  7.21%
-MinhCreator                    █░░░░░░░░░░░░░░░░░░░░░░░░  2.33%
-fast-api-backend               ░░░░░░░░░░░░░░░░░░░░░░░░░  1.81%
+dev-blog                       ██████████████░░░░░░░░░░░ 55.46%
+quicksnip-vite                 ████░░░░░░░░░░░░░░░░░░░░░ 15.07%
+blog-backend                   ███░░░░░░░░░░░░░░░░░░░░░░ 12.93%
+tmp                            █░░░░░░░░░░░░░░░░░░░░░░░░  3.95%
+quicksnip-web                  ░░░░░░░░░░░░░░░░░░░░░░░░░  1.73%
 ```
 
 <!--END_SECTION:waka-->
